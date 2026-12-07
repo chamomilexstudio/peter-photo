@@ -61,6 +61,28 @@ nav a{display:inline-flex;align-items:center;min-height:44px;padding-block:4px}
 .thumb{display:block;min-height:44px}
 .print a:focus-visible,.contact-action:focus-visible{outline:2px solid var(--moss);outline-offset:4px}
 @media(max-width:600px){.surface-grid{grid-template-columns:minmax(0,1fr);gap:34px}.surface-grid .print:first-child{margin-bottom:0}.surface-grid .print:last-child{transform:none}.portfolio-intro h1{line-height:1}.journal-section blockquote{font-size:20px}.contact-sheet{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* Prism study — colors sampled conceptually from Peter's supplied references.
+   Genuine photographs remain the only displayed artwork. */
+:root{--paper:#f3f1eb;--ink:#232b2a;--muted:#4c5759;--line:#babfbb;--moss:#465e57;--dark:#192b31;--light:#f0eee5;--amber:#e4b176;--ice:#a5c3d0;--violet:#a7a2c6}
+.site-header{border-bottom-color:#9faeaa}
+.inquiry-nav{border-bottom-color:#526d69}
+.collection-nav a:hover{color:#365d69}
+.specimen-chamber{background:#142927;color:var(--light);border-color:#526b5d}
+.specimen-chamber .chapter-head p,.specimen-chamber figcaption{color:#d3ded5}
+.specimen-chamber .chapter-no{color:var(--amber)}
+.specimen-chamber .print img{background:#243a34}
+.specimen-chamber a:focus-visible,.dark a:focus-visible{outline-color:var(--amber)}
+.dark{background:#202737;color:#f3f0e9;border-top:1px solid #51586a}
+.dark .chapter-head p,.dark figcaption{color:#d0d9e4}
+.dark .chapter-no{color:var(--violet)}
+.dark .print img{background:#28394b}
+#fleeting .chapter-no{color:#8b4c37}
+#autumn .chapter-no{color:#73572b}
+#recognition .eyebrow{color:#73572b}
+#journal blockquote{border-left-color:#526d69}
+.print figcaption{font-variant-numeric:tabular-nums}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head>
 <body id="top">
 <a class="skip" href="#work">Skip to photographs</a>
@@ -72,10 +94,10 @@ nav a{display:inline-flex;align-items:center;min-height:44px;padding-block:4px}
 <nav class="collection-nav" aria-label="Photographic collections"><a href="#small-worlds">01 / Small worlds</a><a href="#surface-studies">02 / Surface studies</a><a href="#fleeting">03 / Fleeting things</a><a href="#autumn">04 / Autumn light</a><a href="#recognition">Recognition</a></nav>
 
 </section>
-<section class="chapter wrap" id="small-worlds" aria-labelledby="small-title">
-<div class="chapter-head"><span class="chapter-no">01 /</span><h2 id="small-title">Small worlds.</h2><p>Small details that are easily missed: woodland forms, webs and the world close to the ground.</p></div>
+<section class="chapter specimen-chamber" id="small-worlds" aria-labelledby="small-title">
+<div class="wrap"><div class="chapter-head"><span class="chapter-no">01 /</span><h2 id="small-title">Small worlds.</h2><p>Small details that are easily missed: woodland forms, webs and the world close to the ground.</p></div>
 <div class="organic-grid"><figure class="print first" id="frame-02"><a href="photos/02.webp" aria-label="Open photograph 02: Sunlight through woodland trees"><img src="photos/02.webp" alt="Sunlight through woodland trees" width="1024" height="1536" loading=lazy></a><figcaption><span>02</span><span>Sunlight through woodland trees</span></figcaption></figure><figure class="print second" id="frame-03"><a href="photos/03.webp" aria-label="Open photograph 03: Spider suspended above meadow flowers"><img src="photos/03.webp" alt="Spider suspended above meadow flowers" width="1600" height="1067" loading=lazy></a><figcaption><span>03</span><span>Spider suspended above meadow flowers</span></figcaption></figure><figure class="print third" id="frame-04"><a href="photos/04.webp" aria-label="Open photograph 04: Spider and dew-covered web"><img src="photos/04.webp" alt="Spider and dew-covered web" width="1067" height="1600" loading=lazy></a><figcaption><span>04</span><span>Spider and dew-covered web</span></figcaption></figure></div>
-</section>
+</div></section>
 <section class="chapter dark" id="surface-studies" aria-labelledby="surface-title"><div class="wrap">
 <div class="chapter-head"><span class="chapter-no">02 /</span><h2 id="surface-title">Surface studies.</h2><p>Color, repetition and abstraction. An interest in macro and microscopic perspectives informs these experiments.</p></div>
 <div class="surface-grid"><figure class="print " id="frame-05"><a href="photos/05.webp" aria-label="Open photograph 05: Blue surface covered with droplets"><img src="photos/05.webp" alt="Blue surface covered with droplets" width="1024" height="1536" loading=lazy></a><figcaption><span>05</span><span>Blue surface covered with droplets</span></figcaption></figure><figure class="print " id="frame-06"><a href="photos/06.webp" aria-label="Open photograph 06: Violet and golden abstract texture"><img src="photos/06.webp" alt="Violet and golden abstract texture" width="1024" height="1536" loading=lazy></a><figcaption><span>06</span><span>Violet and golden abstract texture</span></figcaption></figure></div>
